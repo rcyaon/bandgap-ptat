@@ -16,6 +16,9 @@ This summation is performed by an OTA-based summing amplifier, which also closes
 
 This topology suits SKY130's imprecise, low-β PNPs (β = 10–20) because accuracy depends on BJT matching rather than absolute device parameters.
 
+## Miscellaneous 
+* [Image to GDS file converter](https://github.com/rcyaon/chip-art)
+
 [^1]: Brokaw — "A simple three-terminal IC bandgap reference," IEEE JSSC, 1974
 
 [^2]: Razavi — *Design of Analog CMOS Integrated Circuits,* 2016
